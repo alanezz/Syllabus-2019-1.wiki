@@ -7,6 +7,7 @@ Antes de seguir el tutorial, dado que no están trabajando con control de versi�
 * Cuando empiecen a trabajar, recuerden **descargar** el código desde el servidor para tener siempre la versión más nueva.
 * **Modularicen** su código. 
 # Tutoriales para distintos editores de texto
+### Por ahora solo está el tutorial para VSCode, pero la mayoría de los editores tienen plugins similares, pueden investigar cómo se usa en su editor favorito. 
 ## VSCode
 [[https://github.com/IIC2413/Syllabus-2019-1/blob/ayudantias/Proyecto/Tutoriales/Images/vscode_market.png|alt=VSCode market]]
 1. Ingresen al mercado de plugins
