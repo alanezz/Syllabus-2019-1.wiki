@@ -1,8 +1,11 @@
 # Introducción
-Para el proyecto, deben programar en PHP. Para facilitar el desarrollo de este, fue otorgado a cada grupo un usuario del servidor, cual tiene PHP y PostgreSQL instalado listo para usar. Ustedes deben escribir el código de PHP de manera local, usando un editor de texto. Sin embargo, para probar la funcionalidad y entregar el proyecto deben subirlo al servidor. Existe la manera manual de subida cual consiste en guardar el código, para luego subirlo al servidor usando FileZilla o bien `scp` detallado en [este tutorial](https://github.com/IIC2413/Syllabus-2019-1/wiki/Tutorial-Servidor). Aunque funciona sin problema, otra manera de subir el código es usar extensiones de su editor de texto, cuales, al momento de guardar los archivos, estos serán subidos al servidor automáticamente. 
+Para el proyecto deben programar en PHP. Para facilitar el desarrollo de éste, fue otorgado a cada grupo un usuario del servidor, quien tiene PHP y PostgreSQL instalados y listos para usar. Ustedes deben escribir el código de PHP de manera local, usando un editor de texto. Luego, para probar las funcionalidades y entregar el proyecto deben subirlo al servidor. 
+
+Existe la manera manual de subida cual consiste en guardar el código, para luego subirlo al servidor usando FileZilla o bien `scp` detallado en [este tutorial](https://github.com/IIC2413/Syllabus-2019-1/wiki/Tutorial-Servidor). Aunque funciona sin problemas, otra manera de subir el código es usar extensiones de su editor de texto, las que, al momento de guardar los archivos, los sube al servidor automáticamente. 
+
 # Importante
-Antes de seguir el tutorial, dado que no están trabajando con control de versión, deben tener en consideración:
-* Si trabajan en el mismo archivo y guardan código al mismo momento, el cambio más reciente **va** a sobreponer la versión de su compañer@, o viceversa.
+Antes de seguir el tutorial, dado que no están trabajando con control de versiones, deben tener en consideración:
+* Si trabajan en el mismo archivo y guardan código al mismo momento, el cambio más reciente **va a sobrescribir** la versión de su compañero o viceversa. Se recomienda que se coordinen para trabajar y subir archivos distintos.
 * Se recomienda fuertemente tener **respaldos** de su código.
 * Cuando empiecen a trabajar, recuerden **descargar** el código desde el servidor para tener siempre la versión más nueva.
 * **Modularicen** su código. 
