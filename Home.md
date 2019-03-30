@@ -1,1 +1,7 @@
-Welcome to the Syllabus-2019-1 wiki!
+Bienvenido al Wiki del curso, puedes encontrar tutoriales que pueden servir para el desarrollo de tu proyecto!
+
+***
+
+[Tutorial general para el proyecto ](https://github.com/IIC2413/Syllabus-2019-1/wiki/Tutorial-Servidor)
+
+[Tutorial para subir archivos al servidor con facilidad desde editor de texto](https://github.com/IIC2413/Syllabus-2019-1/wiki/Subida-de-archivos-usando-editores-de-texto)
