@@ -5,3 +5,5 @@ Bienvenido al Wiki del curso, puedes encontrar tutoriales que pueden servir para
 [Tutorial general para el proyecto](https://github.com/IIC2413/Syllabus-2019-1/wiki/Tutorial-Servidor) (Servidor, Postgres, Filezilla, etc.)
 
 [Tutorial para subir archivos desde editor de texto](https://github.com/IIC2413/Syllabus-2019-1/wiki/Subida-de-archivos-usando-editores-de-texto) (Facilitar desarrollo, archivo de configuración listo para usar, etc.)
+
+[Tutorial para instalación de PostgreSQL](https://github.com/IIC2413/Syllabus-2019-1/wiki/PostgreSQL)
