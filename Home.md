@@ -8,4 +8,4 @@ Bienvenido al Wiki del curso, puedes encontrar tutoriales que pueden servir para
 
 [Tutorial para instalación de PostgreSQL](https://github.com/IIC2413/Syllabus-2019-1/wiki/PostgreSQL)
 
-[Tutorial para ejecutar procedimientos almacenados en el servidor]()
+[Tutorial para ejecutar procedimientos almacenados en el servidor](https://github.com/IIC2413/Syllabus-2019-1/wiki/Ejecutar-procedimientos-almacenados-en-el-servidor)
