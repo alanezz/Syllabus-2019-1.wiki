@@ -30,7 +30,7 @@ Primero debemos ingresar al entorno virtual. Para ello ejecutamos:
 ``` bash
 pipenv shell
 ``` 
-y para correr la aplicación:
+Una vez dentro, para correr la aplicación:
 ```bash
 python app.py
 ```
@@ -42,4 +42,11 @@ Vemos que está funcionando:
 ![](https://i.ibb.co/Qn2GSYH/tutorial2.png)
 
 ## Deploy a producción
-Una vez dentro de la terminal de postgres, pueden ejecutar:
+Antes necesitamos un servidor web que corra nuestra aplicación en producción, como por ejemplo **gunicorn**. Lo instalamos con:
+```bash
+pipenv install gunicorn
+```
+
+Luego, heroku necesitará 2 archivos adicionales:
+* _Procfile_: especifica los comandos que deben ser ejecutados por la aplicación al iniciar. Se puede usar para declarar una variedad de tipos de procesos, incluyendo el servidor web de la aplicación.
+* _requirements.txt_: tiene la misma función que Pipfile.lock, pero en otro formato para ser utilizado por Heroku.
