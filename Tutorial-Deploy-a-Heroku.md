@@ -5,6 +5,8 @@ Supongamos que tenemos una sencilla aplicación en Flask, cuyo código se muestr
 `app.py`
 ```
 from flask import Flask
+import pandas
+import pymongo
 
 app = Flask(__name__)
 
@@ -17,10 +19,12 @@ if __name__ == '__main__':
 ```
 
 ## Manejo de dependencias
-Al igual Una vez dentro del servidor, pueden ejecutar el siguiente comando para ingresar a su base de datos:
+Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la instalación de las librerías necesarias. En este tutorial usaremos `pipenv`. Por lo tanto, debemos hacer:
 ```bash
-psql
+pipenv install flask pandas pymongo
 ```
+Esto genera dos archivos, _Pipfile_ y _Pipfile.lock_, que sirven para congelar las versiones de las librerías que estamos usando.
+
 Se les pedirá una contraseña, que en principio es la misma que utilizaron para ingresar al servidor por primera vez ('grupoXX'). Se sugiere que también la cambien para evitar accesos no autorizados. 
 
 ## Cambio de clave Postgres
