@@ -23,9 +23,19 @@ Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la in
 ```bash
 pipenv install flask pandas pymongo
 ```
-Esto genera dos archivos, _Pipfile_ y _Pipfile.lock_, que sirven para congelar las versiones de las librerías que estamos usando.
+Esto genera dos archivos, _Pipfile_ y _Pipfile.lock_, que sirven para congelar las versiones de las librerías que estamos usando. Así, otro desarrollador solo tiene que ejecutar `pipenv install` para instalarlas.
 
-Se les pedirá una contraseña, que en principio es la misma que utilizaron para ingresar al servidor por primera vez ('grupoXX'). Se sugiere que también la cambien para evitar accesos no autorizados. 
+Para ingresar al entorno virtual ejecutamos:
+``` bash
+pipenv shell
+``` 
+y para correr la aplicación:
+```bash
+python app.py
+```
+
+Vemos que está funcionando:
+
 
 ## Cambio de clave Postgres
 Una vez dentro de la terminal de postgres, pueden ejecutar:
