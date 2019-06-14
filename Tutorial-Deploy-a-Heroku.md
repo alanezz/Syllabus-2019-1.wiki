@@ -19,13 +19,13 @@ if __name__ == '__main__':
 ```
 
 ## Manejo de dependencias
-Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la instalación de las librerías necesarias. Esto les permitirá ejecutar la aplicación de forma local sin llenar su ordenador de librerías. 
+Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la instalación de las librerías necesarias. Esto les permitirá ejecutar la aplicación de forma local en un entornoc controlado y sin llenar su ordenador de librerías. 
 
 En este tutorial usaremos `pipenv`. Por lo tanto, debemos hacer:
 ```bash
 pipenv install flask pandas pymongo
 ```
-Esto genera dos archivos, _Pipfile_ y _Pipfile.lock_, que sirven para congelar las versiones de las librerías que estamos usando. Así, otro desarrollador solo tiene que ejecutar `pipenv install` para instalarlas.
+Esto genera dos archivos, _Pipfile_ y _Pipfile.lock_, que sirven para congelar las versiones de las librerías que estamos usando. Así, otro desarrollador solo tiene que ejecutar `pipenv install` para instalarlas y no tener problemas de compatibilidad.
 
 ## Correr la aplicación de forma local
 Primero debemos ingresar al entorno virtual. Para ello ejecutamos:
