@@ -19,7 +19,7 @@ if __name__ == '__main__':
 ```
 
 ## Manejo de dependencias
-Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la instalación de las librerías necesarias. Esto les permitirá ejecutar la aplicación de forma local en un entornoc controlado y sin llenar su ordenador de librerías. 
+Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la instalación de las librerías necesarias. Esto les permitirá ejecutar la aplicación de forma local en un entorno controlado y sin llenar su ordenador de librerías. 
 
 En este tutorial usaremos `pipenv`. Por lo tanto, debemos hacer:
 ```bash
