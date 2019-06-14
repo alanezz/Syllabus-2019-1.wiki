@@ -63,6 +63,30 @@ pip freeze > requirements.txt
 ```
 
 Ahora estamos listos para subir nuestra aplicación :ok_hand:. 
-Para ello necesitamos instalar la [Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) de Heroku. 
-Nos loggeamos desde la terminal con 
-`heroku login`
+Para continuar necesitamos instalar la [Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) de Heroku. 
+
+Una vez instalada, nos loggeamos desde la terminal con 
+```
+heroku login
+```
+
+Luego, creamos una aplicación de heroku con:
+```
+heroku create
+```
+Esto nos entrega una URL del tipo [https://shrouded-bastion-96026.herokuapp.com/ ](https://shrouded-bastion-96026.herokuapp.com/ ). Lo que en realidad hizo este comando fue añadir un repositorio remoto para nuestro proyecto, que será el encargado de correr nuestra aplicación.
+
+Si ingresamos a este URL, vemos que nuestra aplicación no está corriendo. Esto es porque no hemos hecho commit de nuestros archivos y no los hemos pusheado a este repositorio remoto.
+```
+git add --all
+git commit -m "my first app"
+git push heroku master
+```
+Este último comando, además de subir los cambios, provoca el build de la aplicación, que podemos seguir a través de la terminal.
+
+Nota 1: para hacer otro deploy, basta con repetir esas últimas 3 instrucciones.
+Nota 2: para subir los cambios a su repositorio de git, pueden hacer de forma paralela `git push`.
+
+Finalmente, nuestra aplicación está operativa!
+
+![](https://i.ibb.co/PGTgqwv/tutorial3.png)
