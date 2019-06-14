@@ -81,7 +81,6 @@ Esto nos entrega una URL del tipo [https://shrouded-bastion-96026.herokuapp.com/
 Si ingresamos a este URL, vemos que nuestra aplicación no está corriendo. Esto es porque no hemos hecho commit de nuestros archivos y no los hemos pusheado a este repositorio remoto.
 ```
 git add --all
-
 git commit -m "my first app"
 git push heroku master
 ```
@@ -100,3 +99,5 @@ Finalmente, nuestra aplicación está operativa!
 * En general, un proyecto local puede estar relacionado con múltiples repositorios remotos. Así podemos pushear a distintas ramas de cada uno con la sisntaxis `git push <remoto> <rama>`
 
 * Pueden administrar su aplicación desde el [Dashboard](https://dashboard.heroku.com/apps) de Heroku.
+
+* Los archivos de esta aplicación están [aquí](https://github.com/IIC2413/Syllabus-2019-1/tree/master/Ayudant%C3%ADas/heroku-tutorial-app)
