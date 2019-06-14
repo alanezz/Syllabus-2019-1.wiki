@@ -1,6 +1,7 @@
 Bienvenido al Wiki del curso, puedes encontrar tutoriales que pueden servir para el desarrollo de tu proyecto!
 
 ***
+[Tutorial para subir aplicaciones en Heroku](https://github.com/IIC2413/Syllabus-2019-1/wiki/Tutorial-Deploy-a-Heroku) 
 
 [Tutorial general para el proyecto](https://github.com/IIC2413/Syllabus-2019-1/wiki/Tutorial-Servidor) (Servidor, Postgres, Filezilla, etc.)
 
