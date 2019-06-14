@@ -42,6 +42,7 @@ Vemos que está funcionando:
 ![](https://i.ibb.co/Qn2GSYH/tutorial2.png)
 
 ## Deploy a producción
+
 Antes necesitamos un servidor web que corra nuestra aplicación en producción, como por ejemplo **gunicorn**. Lo instalamos con:
 ```bash
 pipenv install gunicorn
@@ -49,4 +50,19 @@ pipenv install gunicorn
 
 Luego, heroku necesitará 2 archivos adicionales:
 * _Procfile_: especifica los comandos que deben ser ejecutados por la aplicación al iniciar. Se puede usar para declarar una variedad de tipos de procesos, incluyendo el servidor web de la aplicación.
-* _requirements.txt_: tiene la misma función que Pipfile.lock, pero en otro formato para ser utilizado por Heroku.
+* _requirements.txt_: tiene la misma función que Pipfile.lock, pero en otro formato para ser leído por Heroku.
+
+Por lo tanto, creamos un archivo llamado `Procfile` con el siguiente contenido:
+```
+web: gunicorn app:app
+```
+
+Y para crear el archivo de requerimientos ejecutamos:
+```
+pip freeze > requirements.txt
+```
+
+Ahora estamos listos para subir nuestra aplicación :ok_hand:. 
+Para ello necesitamos instalar la [Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) de Heroku. 
+Nos loggeamos desde la terminal con 
+`heroku login`
