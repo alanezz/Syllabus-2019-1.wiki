@@ -50,7 +50,7 @@ Primero, necesitamos un servidor web que corra nuestra aplicación en producció
 pipenv install gunicorn
 ```
 
-Luego, heroku necesitará 2 archivos adicionales:
+Luego, Heroku necesitará 2 archivos adicionales:
 * _Procfile_: especifica los comandos que deben ser ejecutados por la aplicación al iniciar. Se puede usar para declarar una variedad de tipos de procesos, incluyendo el servidor web de la aplicación.
 * _requirements.txt_: tiene la misma función que Pipfile.lock, pero en otro formato para ser leído por Heroku.
 
