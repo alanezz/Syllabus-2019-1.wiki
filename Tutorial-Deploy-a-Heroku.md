@@ -52,18 +52,13 @@ pipenv install gunicorn
 
 Luego, Heroku necesitará 2 archivos adicionales:
 * _Procfile_: especifica los comandos que deben ser ejecutados por la aplicación al iniciar. Se puede usar para declarar una variedad de tipos de procesos, incluyendo el servidor web de la aplicación.
-* _requirements.txt_: tiene la misma función que Pipfile.lock, pero en otro formato para ser leído por Heroku.
+* _requirements.txt_: tiene la misma función que Pipfile.lock, así que en este caso no lo usaremos. En caso de que no ocupen pipenv, este archivo se genera con `pip freeze > requirements.txt`
 
 Por lo tanto, creamos un archivo llamado `Procfile` con el siguiente contenido:
 ```
 web: gunicorn app:app
 ```
 Donde `app:` sirve para especificar el nombre del ejecutable, en este caso `app.py`
-
-Para crear el archivo de requerimientos ejecutamos:
-```
-pip freeze > requirements.txt
-```
 
 Ahora estamos listos para subir nuestra aplicación :ok_hand:. 
 Para continuar necesitamos instalar la [Command Line Interface](https://devcenter.heroku.com/articles/heroku-cli#download-and-install) de Heroku. 
