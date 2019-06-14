@@ -86,9 +86,11 @@ git push heroku master
 ```
 Este último comando, además de subir los cambios, provoca el build de la aplicación, que podemos seguir a través de la terminal.
 
-Nota 1: para hacer otro deploy, basta con repetir esas últimas 3 instrucciones.
-Nota 2: para subir los cambios a su repositorio de git, pueden hacer de forma paralela `git push`.
-
 Finalmente, nuestra aplicación está operativa!
 
 ![](https://i.ibb.co/PGTgqwv/tutorial3.png)
+
+## Notas
+
+* Para hacer otro deploy, basta con repetir las últimas 3 instrucciones.
+* Les recomendamos iniciar su aplicación desde un nuevo repositorio vacío de git. De esta forma podrán subir sus cambios con `git push` y trabajar en grupo.
