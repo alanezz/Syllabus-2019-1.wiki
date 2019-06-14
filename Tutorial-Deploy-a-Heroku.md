@@ -19,13 +19,15 @@ if __name__ == '__main__':
 ```
 
 ## Manejo de dependencias
-Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la instalación de las librerías necesarias. En este tutorial usaremos `pipenv`. Por lo tanto, debemos hacer:
+Al igual que para la entrega 4, sugerimos utilizar un entorno virtual para la instalación de las librerías necesarias. Esto les permitirá ejecutar la aplicación de forma local sin llenar su ordenador de librerías. 
+
+En este tutorial usaremos `pipenv`. Por lo tanto, debemos hacer:
 ```bash
 pipenv install flask pandas pymongo
 ```
 Esto genera dos archivos, _Pipfile_ y _Pipfile.lock_, que sirven para congelar las versiones de las librerías que estamos usando. Así, otro desarrollador solo tiene que ejecutar `pipenv install` para instalarlas.
 
-## Correr la aplicación
+## Correr la aplicación de forma local
 Primero debemos ingresar al entorno virtual. Para ello ejecutamos:
 ``` bash
 pipenv shell
@@ -74,7 +76,7 @@ Luego, creamos una aplicación de heroku con:
 ```
 heroku create
 ```
-Esto nos entrega una URL del tipo [https://shrouded-bastion-96026.herokuapp.com/ ](https://shrouded-bastion-96026.herokuapp.com/ ). Lo que en realidad hizo este comando fue añadir un repositorio remoto para nuestro proyecto, que será el encargado de correr nuestra aplicación.
+Esto nos entrega una URL del tipo [https://shrouded-bastion-96026.herokuapp.com/ ](https://shrouded-bastion-96026.herokuapp.com/ ). Lo que en realidad hizo este comando fue añadir un repositorio remoto para nuestro proyecto, que será el encargado de almacenar los archivos y hacer _build_ de la aplicación.
 
 Si ingresamos a este URL, vemos que nuestra aplicación no está corriendo. Esto es porque no hemos hecho commit de nuestros archivos y no los hemos pusheado a este repositorio remoto.
 ```
