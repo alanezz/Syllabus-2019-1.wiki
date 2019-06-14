@@ -94,6 +94,9 @@ Finalmente, nuestra aplicación está operativa!
 ## Notas
 
 * Para hacer otro deploy, basta con repetir las últimas 3 instrucciones.
+
 * Les recomendamos iniciar su aplicación desde un nuevo repositorio privado de git. De esta forma podrán subir sus cambios con `git push` y trabajar en grupo con manejo de versiones. 
+
 * En general, un proyecto local puede estar relacionado con múltiples repositorios remotos. Así podemos pushear a distintas ramas de cada uno con la sisntaxis `git push <remoto> <rama>`
+
 * Pueden administrar su aplicación desde el [Dashboard](https://dashboard.heroku.com/apps) de Heroku.
