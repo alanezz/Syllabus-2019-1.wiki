@@ -45,7 +45,7 @@ Vemos que está funcionando:
 
 ## Deploy a producción
 
-Antes necesitamos un servidor web que corra nuestra aplicación en producción, como por ejemplo **gunicorn**. Lo instalamos con:
+Primero, necesitamos un servidor web que corra nuestra aplicación en producción de manera eficiente, como por ejemplo **gunicorn**. Lo instalamos con:
 ```bash
 pipenv install gunicorn
 ```
