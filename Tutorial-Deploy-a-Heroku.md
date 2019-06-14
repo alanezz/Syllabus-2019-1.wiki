@@ -58,8 +58,9 @@ Por lo tanto, creamos un archivo llamado `Procfile` con el siguiente contenido:
 ```
 web: gunicorn app:app
 ```
+Donde `app:` sirve para especificar el nombre del ejecutable, en este caso `app.py`
 
-Y para crear el archivo de requerimientos ejecutamos:
+Para crear el archivo de requerimientos ejecutamos:
 ```
 pip freeze > requirements.txt
 ```
